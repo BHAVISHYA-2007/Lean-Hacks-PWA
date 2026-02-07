@@ -1,7 +1,7 @@
 {
   "name": "Delhi Sudarshan",
   "short_name": "Sudarshan",
-  "start_url": "/report.html",
+  "start_url": "/",
   "display": "standalone",
   "background_color": "#f8fafc",
   "theme_color": "#2563eb",
